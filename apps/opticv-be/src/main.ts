@@ -17,6 +17,7 @@ async function bootstrap() {
   const port = configService.get<number>('port', 3000);
   const env = configService.get<string>('nodeEnv');
 
+  app.enableCors();
   await app.listen(port);
   Logger.log(
     `🚀 Environment: ${env} - App is running on: http://localhost:${port}/${globalPrefix}`,
