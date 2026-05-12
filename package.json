@@ -3,7 +3,9 @@
   "version": "0.0.0",
   "license": "MIT",
   "scripts": {
-    "start-be:dev": "cross-env NODE_ENV=development nx serve opticv-be"
+    "start-be:dev": "cross-env NODE_ENV=development nx serve opticv-be",
+    "start-web": "nx serve opticv-web",
+    "build-datatypes": "nx build datatypes"
   },
   "private": true,
   "devDependencies": {
