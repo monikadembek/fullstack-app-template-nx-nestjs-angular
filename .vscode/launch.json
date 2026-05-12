@@ -4,9 +4,9 @@
     {
       "type": "node",
       "request": "launch",
-      "name": "Debug @org/opticv-be with Nx",
+      "name": "Debug @opticv/opticv-be with Nx",
       "runtimeExecutable": "npx",
-      "runtimeArgs": ["nx", "serve", "@org/opticv-be"],
+      "runtimeArgs": ["nx", "serve", "@opticv/opticv-be"],
       "env": {
         "NODE_OPTIONS": "--inspect=9229"
       },

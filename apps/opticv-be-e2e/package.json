@@ -1,10 +1,10 @@
 {
-  "name": "@org/opticv-be-e2e",
+  "name": "@opticv/opticv-be-e2e",
   "version": "0.0.1",
   "private": true,
   "nx": {
     "implicitDependencies": [
-      "@org/opticv-be"
+      "@opticv/opticv-be"
     ],
     "targets": {
       "e2e": {
@@ -17,8 +17,8 @@
           "passWithNoTests": true
         },
         "dependsOn": [
-          "@org/opticv-be:build",
-          "@org/opticv-be:serve"
+          "@opticv/opticv-be:build",
+          "@opticv/opticv-be:serve"
         ]
       }
     }

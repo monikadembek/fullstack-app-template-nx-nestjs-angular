@@ -1,5 +1,5 @@
 {
-  "name": "@org/opticv-be",
+  "name": "@opticv/opticv-be",
   "version": "0.0.1",
   "private": true,
   "nx": {
@@ -63,15 +63,15 @@
           "build"
         ],
         "options": {
-          "buildTarget": "@org/opticv-be:build",
+          "buildTarget": "@opticv/opticv-be:build",
           "runBuildTargetDependencies": false
         },
         "configurations": {
           "development": {
-            "buildTarget": "@org/opticv-be:build:development"
+            "buildTarget": "@opticv/opticv-be:build:development"
           },
           "production": {
-            "buildTarget": "@org/opticv-be:build:production"
+            "buildTarget": "@opticv/opticv-be:build:production"
           }
         }
       },
